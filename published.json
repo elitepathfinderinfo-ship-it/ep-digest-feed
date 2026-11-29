@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22",
+  "generatedAt": "2026-11-29",
   "items": [
     {
       "headline": "Hong Kong exports rocket 40.8% in May as the world keeps buying AI gear",
@@ -6726,6 +6726,158 @@
         {
           "title": "Hong Kong Government",
           "url": "https://www.info.gov.hk/gia/general/202611/18/P2026111800379.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-W48-005",
+      "headline": "US proposes new tariffs on manufactured imports including goods from China",
+      "week": "2026-W48",
+      "weekLabel": "23–29 Nov 2026",
+      "date": "2026-11-25",
+      "region": "Global / HK",
+      "practiceAreas": [
+        "International Trade",
+        "China / Cross-border"
+      ],
+      "whatsTheNews": "The United States Trade Representative announced findings in 14 investigations into excess manufacturing capacity on 25 November. It proposed tariffs of up to 20% on certain Chinese goods, taking account of duties on those goods under a separate forced labour investigation. One list of products would face rates of up to 10%, while another would be exempt under the proposal. The agency invited written comments by 5 January 2027 before deciding what action to take.",
+      "whatItMeans": "A tariff is a tax collected when goods enter a country. The US importer usually pays it at the border, but who ultimately bears the cost depends on what the buyer, supplier and customer will accept. Suppose a Hong Kong trader quotes a US shop a price for lamps made in mainland China. If a new duty adds US$8 per lamp, the shop might ask the trader for a US$5 discount and absorb the remaining US$3 itself. Whether the trader can afford that discount depends on what was left after paying the factory and freight. The proposal matters even before a rate is set because today's quote may cover goods that arrive months later. For this proposal, the product and its origin affect which list and rate might apply. Sending a mainland made lamp through a Hong Kong warehouse does not by itself change where it was made. A trader choosing a price today needs to know both its likely exposure and whether it can reopen the price when the final rules are known.",
+      "clients": [
+        "A Hong Kong exporter quoting for a year of deliveries faces two decisions at once. A fixed price might win the order but leave the exporter funding any discount its customer demands when duties rise. A shorter quote or an agreed price adjustment could protect its margin, provided the customer accepts the added uncertainty.",
+        "An American buyer comparing bids from two Hong Kong trading houses needs to ask where and how each product is made. The seller's address alone cannot tell it what duty is due. Before moving an order, the buyer needs a comparison that includes freight, possible duties and the cost of qualifying a different factory.",
+        "A mainland factory selling through a Hong Kong distributor may be asked to reduce its price before the US has reached a decision. It could offer a discount only on shipments that actually face additional duty. That would give the distributor some price protection without cutting the factory's return on every order it already holds."
+      ],
+      "lawFirms": [
+        "For the trade team, a US buyer may now need to decide which products to flag for a price review and whether to submit evidence before 5 January. Its Hong Kong supplier can describe the materials and manufacturing steps. Matching those facts to the proposed product lists gives the buyer a basis for deciding which orders warrant attention.",
+        "For the commercial team, a Hong Kong trader might have promised a delivered price months before the goods are due to reach the US. Whether the buyer can insist on that price turns on the contract. A trader bidding for repeat business may seek help agreeing what triggers a price change and who can walk away if the new price is too high.",
+        "For the banking team, a lender financing a US importer's purchases may be asked to fund duties as well as the goods before any retail sales arrive. It needs to decide whether to increase the facility or require more cash from the importer. The team can establish what the lender could recover from the goods or unpaid customer invoices if the order loses money."
+      ],
+      "sources": [
+        {
+          "title": "Office of the United States Trade Representative",
+          "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+        }
+      ]
+    },
+    {
+      "id": "2026-W48-009",
+      "headline": "Hong Kong passes bill halving profits tax on qualifying trades in physical commodities",
+      "week": "2026-W48",
+      "weekLabel": "23–29 Nov 2026",
+      "date": "2026-11-25",
+      "region": "HK",
+      "practiceAreas": [
+        "Tax",
+        "International Trade"
+      ],
+      "whatsTheNews": "Lawmakers passed Hong Kong's shipping and physical commodity trading tax bill on 25 November. It introduces a concession charging half the usual profits tax rate on qualifying physical commodity trading profits and improves existing shipping concessions. The concessions cover qualifying profits from assessment years beginning on or after 1 April 2025, with gazettal scheduled for 4 December. Qualifying traders incurring specified maritime service expenses must direct a proportion of that spending to Hong Kong providers. An additional 15% rate option is available for eligible businesses under the relevant regimes to ease compliance with international minimum tax rules.",
+      "whatItMeans": "A commodity trader buys and sells physical goods, such as raw materials, earning a margin between sale proceeds and the costs of the trade. Profits tax applies to the taxable profit, not the whole value of every shipment. A lower rate can therefore improve the return from locating qualifying trading activity in Hong Kong, but it does not turn a loss making transaction into a profitable one. This concession also links tax treatment to local maritime service spending, giving traders a reason to assess their suppliers as well as their office location. The alternative rate option recognises a further complication for large international groups. A low local tax bill may be offset by additional tax under minimum tax rules. Management needs to compare the total result rather than choose the smallest headline rate. With the bill passed, businesses can assess their qualifying activities, past profits and service purchases against the detailed conditions before deciding whether to claim relief or change their operating arrangements.",
+      "clients": [
+        "Commodity traders should separate qualifying trading income from other income before estimating the saving. A company with several activities cannot assume the concession covers its entire profit. The retrospective assessment period also makes existing accounting records relevant, so reviewing how income and expenses were recorded may affect the value of a claim.",
+        "Hong Kong maritime service providers may gain an additional reason for traders to use them, because the concession requires a share of specified service spending locally. That does not guarantee new orders. Providers need to understand which services qualify and offer evidence of their work so customers can compare price and service quality alongside tax eligibility.",
+        "International shipping and trading groups should compare the concession with the alternative 15% option across their wider tax position. A lower Hong Kong rate can be less attractive if it brings another tax calculation and additional payments elsewhere. The decision requires a view of total cost, administration and the actual activities performed in each jurisdiction."
+      ],
+      "lawFirms": [
+        "The passed bill links relief to qualifying profits and local maritime spending, so the tax team may be asked by traders whether their existing operations qualify. The client needs to decide whether to claim for the earlier assessment period or change future arrangements. Reviewing the income and service evidence now helps distinguish a real saving from an optimistic forecast.",
+        "For the commercial team, a commodity trader might save money by switching maritime suppliers, yet lose a larger tax saving if too little qualifying work stays in Hong Kong. Before awarding the contract it may ask whether the bidder can subcontract the work overseas and what its invoices will show. Those answers affect which bid is actually cheaper.",
+        "The new regimes include an alternative 15% rate, so the international tax team may advise shipping groups comparing local relief with their wider minimum tax obligations. The client must decide which available treatment produces the better overall outcome. Coordinating that choice across group entities can avoid budgeting for a saving that another jurisdiction's rules may reduce."
+      ],
+      "sources": [
+        {
+          "title": "Hong Kong Government news",
+          "url": "https://www.news.gov.hk/eng/2026/11/20261125/20261125_165105_536.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-W48-010",
+      "headline": "Hong Kong proposes compulsory injury cover for app delivery workers",
+      "week": "2026-W48",
+      "weekLabel": "23–29 Nov 2026",
+      "date": "2026-11-27",
+      "region": "HK",
+      "practiceAreas": [
+        "Employment"
+      ],
+      "whatsTheNews": "Hong Kong gazetted the Digital Platform Workers Compensation Bill on 27 November. The proposal would establish compensation liabilities for operators when food, beverage or goods delivery platform workers are injured or killed while performing platform work. Operators would have to buy compulsory injury compensation insurance, maintain worker records, issue payment slips and report accidents. Workers would also have accident notification and medical examination obligations. First and second readings are scheduled for 9 December, with phased commencement envisaged if lawmakers pass the bill.",
+      "whatItMeans": "Delivery platforms connect orders with people who perform the deliveries, often through an app rather than a conventional workplace. An injury interrupts the worker's income and can generate medical and other costs. This bill would place defined compensation responsibilities on platform operators and require insurance to support those obligations. Insurance spreads an uncertain accident cost through premiums, but it does not remove the need to establish who was working, what happened and what earnings should count. That is why records and payment slips are part of the proposal alongside compensation. For a platform, the commercial effect could reach the cost of each delivery, the design of its systems and the process for handling an accident. For workers, a statutory route could make the basis of compensation clearer. The bill is not yet an operating requirement. Businesses now have a concrete text to assess and a parliamentary process to follow, while the eventual implementation timetable and detailed application still need to be checked.",
+      "clients": [
+        "Delivery platforms need to estimate the cost of insurance and administration alongside the proposed compensation liabilities. That estimate may affect delivery fees or the return from each order, but passing every cost to customers could reduce demand. Examining worker records and accident procedures now can show what operational changes would be needed if the bill passes.",
+        "Insurers considering this business need information about delivery activity, earnings and accident exposure to price cover. An app connecting many workers may not hold all the records in a form suitable for handling claims. Operators and insurers therefore need to agree what information can be supplied reliably before assuming an insurance product solves the entire problem.",
+        "Delivery workers should understand how reporting an accident and documenting earnings could affect a future claim. App payment history may be important when establishing the relevant income. The proposed protections should not be confused with an immediate entitlement under an enacted law, so workers need clear explanations of the bill's stage and later commencement arrangements."
+      ],
+      "lawFirms": [
+        "For the employment team, consider a rider injured after accepting an order but before reaching the restaurant. A delivery platform pricing its insurance needs to know when work covered by the bill would begin and what the app could prove about that journey. Its answer changes both the risk it needs to insure and the records it needs to keep.",
+        "Compulsory injury insurance is part of the proposal, so the insurance team may help operators and insurers design cover around the statutory liabilities. Their commercial decision is what risk the premium buys protection against. Checking exclusions, claims cooperation and the definition of covered work early can prevent a gap between the future duty and the policy purchased.",
+        "For the technology contracts team, a platform that buys its app software may need to prove which order a rider was carrying and how much the rider earned. If only the software supplier can retrieve those records, the operator could struggle to deal with an injury claim. It may ask the team to secure access and delivery times when it next negotiates with the supplier."
+      ],
+      "sources": [
+        {
+          "title": "Hong Kong Government",
+          "url": "https://www.info.gov.hk/gia/general/202611/27/P2026112600354.htm"
+        },
+        {
+          "title": "Human Resources Director",
+          "url": "https://www.hcamag.com/asia/specialisation/employment-law/hong-kong-tables-landmark-bill-to-cover-gig-delivery-worker-injuries/599114"
+        }
+      ]
+    },
+    {
+      "id": "2026-W48-011",
+      "headline": "Hong Kong suspends Gleneagles Hospital’s access to shared health records after an app breach",
+      "week": "2026-W48",
+      "weekLabel": "23–29 Nov 2026",
+      "date": "2026-11-24",
+      "region": "HK",
+      "practiceAreas": [
+        "Cybersecurity / Data"
+      ],
+      "whatsTheNews": "Hong Kong's Health Bureau suspended Gleneagles Hospital's eHealth registration following a patient app data breach, RTHK reported on 24 November. The hospital said it discovered unauthorised activity on 18 November and authorities were notified on 23 November. During the suspension it cannot access or provide records through eHealth. Officials said the hospital app has no direct connection to eHealth and there was no evidence the central system had been compromised. The Department of Health required an investigation report within four weeks and will assess whether healthcare legislation or the private hospital code was breached.",
+      "whatItMeans": "A hospital's patient app and the shared eHealth record system are different services. A problem in the first does not prove that the second was attacked, but a regulator can still restrict the hospital's access while assessing the risk. That creates an operational consequence beyond repairing the affected app. The hospital needs safe ways to obtain and exchange information required for patient care during the suspension. It also shows that a healthcare data incident can engage the rules governing a licensed hospital, as well as privacy obligations. The cost may include investigation, alternative processes and the work needed to satisfy authorities that access can safely resume. An investigation is not a final finding of a legal breach, and the available report does not establish that all medical records were exposed. Management's immediate decision is how to maintain dependable clinical information while preserving evidence, notifying affected people and preparing the detailed account the Department of Health has requested.",
+      "clients": [
+        "Gleneagles must plan around losing access to shared electronic records while the incident is investigated. Staff need approved methods for obtaining information required for treatment without creating new data risks. Clear operational guidance matters because simply taking the patient app offline does not answer how clinicians will work during the separate eHealth suspension.",
+        "Other private healthcare providers should assess how a security incident could affect their access to shared services, not just their own systems. A functioning local database may still leave a gap if a regulator restricts connectivity. Testing alternative processes can reveal dependencies that need attention before an incident makes them urgent.",
+        "Patients and referring providers need clear explanations of what information can still be shared and through which channels. The report does not establish that eHealth itself was compromised, so confusing the two systems could undermine confidence unnecessarily. Accurate communications should distinguish confirmed exposure, precautionary restrictions and findings still under investigation."
+      ],
+      "lawFirms": [
+        "For the healthcare regulatory team, Gleneagles faces a four week deadline while clinicians still need patient histories. It may want advice on what the regulator will need to see before access can resume, from evidence about the app to arrangements for continuing care. That helps management decide which work to commission first while the hospital is disconnected.",
+        "The hospital cannot exchange records through eHealth during suspension, so the data privacy team may advise on alternative information flows for patient care. The client must decide how to share necessary records securely without assuming every familiar channel remains available. Reviewing access controls and patient communications can help preserve service while the restriction continues.",
+        "For the technology contracts team, a hospital investigating its app may depend on a supplier that holds the relevant records. If the supplier promises only routine support, the hospital could miss its reporting deadline while waiting for evidence. It has a reason to ask the team what assistance it can require now and who must pay for the investigation."
+      ],
+      "sources": [
+        {
+          "title": "RTHK",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1879119-20261124.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-W48-013",
+      "headline": "Hong Kong proposes simpler minimum tax calculations for qualifying multinational groups",
+      "week": "2026-W48",
+      "weekLabel": "23–29 Nov 2026",
+      "date": "2026-11-25",
+      "region": "Global / HK",
+      "practiceAreas": [
+        "Tax",
+        "China / Cross-border"
+      ],
+      "whatsTheNews": "On 25 November Hong Kong announced changes to the rules for calculating minimum tax for multinational groups. The measures incorporate updated international guidance and introduce safe harbours, which can simplify a calculation when a group meets specified conditions. Separate rules would allow the government to prescribe a tax reserve certificate form for assessments under the regime. The government said the measures would go before lawmakers on 2 December and take effect on 19 February 2027 once legislative procedures were complete. The underlying tax already applies to eligible groups from 2025.",
+      "whatItMeans": "Minimum tax rules look beyond a company's ordinary local tax rate to the amount of tax borne by an international group under a common calculation. Where the result falls below the required floor, an additional amount may be payable. Performing that calculation across many entities can itself be expensive because accounting and tax records differ between countries. A safe harbour is a route that can simplify the treatment of a qualifying situation if specified conditions are met. It is not a blanket exemption for every multinational company. This week's amendments concern how Hong Kong implements updated international guidance, rather than the launch of a new tax on all businesses. Groups need to establish whether a simplification applies to their own facts and what evidence supports using it. The practical decision is how to update reporting processes and tax estimates for the announced timetable without assuming that the changes automatically reduce the amount payable or eliminate other filing obligations.",
+      "clients": [
+        "Multinational groups with Hong Kong operations should compare the updated rules with the assumptions used in their tax calculations. A simplification could reduce the work required, but only if the relevant conditions are satisfied. Finance teams need enough evidence to support the treatment before removing information requests or reducing the resources assigned to reporting.",
+        "Hong Kong subsidiaries may depend on information held by their overseas group, even when local accounts are complete. The implementation timetable gives them a reason to agree who supplies and checks that information. Clear responsibilities can prevent late changes in a central calculation from leaving the local business unable to explain its tax position.",
+        "Groups estimating cash needed for tax should separate administrative savings from a reduction in tax liability. Easier calculations do not necessarily produce a smaller payment. The announced tax reserve certificate changes also warrant checking how disputed assessments would be handled, rather than treating an accounting estimate as the final amount the group must pay."
+      ],
+      "lawFirms": [
+        "For the tax team, a group with several Hong Kong companies might qualify for a simpler calculation and save the cost of preparing a full one. Before changing its budget, the finance director needs to know which conditions the group meets and which accounts prove it. That gives the team a specific question to answer before staff start collecting unnecessary records.",
+        "For the corporate team, a group buying a Hong Kong subsidiary may have assumed the seller would supply all the tax figures needed after completion. The revised calculations give it a reason to check. If the underlying records sit with the seller's head office, the buyer may ask the team to secure access while it still has a purchase agreement to negotiate.",
+        "For the tax disputes team, a multinational that expects to challenge an assessment needs to know how much cash it might have to set aside while the amount is disputed. The proposed certificate form gives its treasury staff a reason to ask how payment and objections would work under this regime before they commit that cash to the rest of the business."
+      ],
+      "sources": [
+        {
+          "title": "Hong Kong Government",
+          "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500301.htm"
         }
       ]
     }
