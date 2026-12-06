@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-12-06",
   "items": [
     {
       "headline": "Hong Kong exports rocket 40.8% in May as the world keeps buying AI gear",
@@ -6878,6 +6878,123 @@
         {
           "title": "Hong Kong Government",
           "url": "https://www.info.gov.hk/gia/general/202611/25/P2026112500301.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-W49-002",
+      "headline": "HKEX asks whether Hong Kong shares should trade in additional early and late sessions",
+      "week": "2026-W49",
+      "weekLabel": "30 Nov–6 Dec 2026",
+      "date": "2026-12-03",
+      "region": "HK",
+      "practiceAreas": [
+        "Capital Markets"
+      ],
+      "whatsTheNews": "HKEX published a discussion paper on 3 December exploring additional trading sessions for Hong Kong's securities market. Illustrative windows run from 6am to 9am and from 6pm to 1am, with either, both or neither under consideration. Existing sessions, including the lunch break, would remain unchanged under the illustrated approach, and participation in additional sessions would be optional. HKEX also asks whether eligible securities should initially be restricted to a more actively traded group, such as Hang Seng Index constituents. Feedback closes on 29 January 2027, and no change to trading hours has been decided.",
+      "whatItMeans": "An exchange brings buyers and sellers together at agreed times. If important overseas news arrives while Hong Kong's share market is closed, an investor may have to wait to buy or sell those shares locally. Extra sessions could shorten that wait and overlap more with working hours in Europe and North America. But opening a market does not guarantee that enough buyers and sellers will turn up. With fewer orders available, an investor could face a larger gap between the price offered by buyers and the price demanded by sellers. Brokers would also need systems, staff and arrangements for funding trades outside their usual day. Because brokers could choose whether to join, each would need to estimate how many paying customers would use those hours. A broker serving US funds may reach a different conclusion from one serving mostly local retail clients. The next decision is what evidence market users should submit about demand, trading safeguards and operational readiness before HKEX decides whether to pursue any change.",
+      "clients": [
+        "Brokerages should estimate demand for the illustrative sessions before promising clients access. A firm may need overnight support and arrangements with its service providers even if few customers trade. Because participation would be optional, management can compare the expected extra business with the cost of running a dependable service and responding when a trade fails.",
+        "Investment managers could gain another opportunity to react to overseas events, but they should not assume prices would be equally attractive at every hour. Fewer available orders can make a large trade more expensive. Their response to the paper should address whether additional access would improve execution for their actual portfolios and what safeguards they would need.",
+        "Listed companies should consider how a longer potential trading day would affect their ability to assess and communicate important developments. Investors may be trading at times currently used for internal review. No new timetable is in force, but identifying the staff and decision processes needed for a late announcement would make their feedback more useful."
+      ],
+      "lawFirms": [
+        "HKEX is considering optional sessions lasting into the night, so a broker deciding whether to participate may ask the financial regulatory team how its controls and client service would need to operate. Its exposure includes accepting orders when fewer staff are available to handle problems. Advice can help it cost a workable service before responding to the discussion paper.",
+        "The paper identifies issuer disclosures as a consideration, giving a listed company a reason to consult the capital markets team about its announcement procedures. A longer trading day could reduce the quiet periods management currently uses to assess news. The client needs to understand which decisions would require faster escalation before supporting a particular model.",
+        "An optional late session could require a brokerage's technology supplier to provide support beyond its current contracted hours. The technology contracts team can assess whether existing service promises cover that window and the cost of extending them. This helps the broker decide whether expected trading income justifies new service commitments before it opts in."
+      ],
+      "sources": [
+        {
+          "title": "HKEX",
+          "url": "https://www.hkex.com.hk/News/Market-Communications/2026/261203news?sc_lang=en"
+        }
+      ]
+    },
+    {
+      "id": "2026-W49-006",
+      "headline": "China and ASEAN bring their upgraded trade agreement into force",
+      "week": "2026-W49",
+      "weekLabel": "30 Nov–6 Dec 2026",
+      "date": "2026-12-02",
+      "region": "Global / HK",
+      "practiceAreas": [
+        "International Trade",
+        "China / Cross-border"
+      ],
+      "whatsTheNews": "The upgraded trade agreement between China and the Association of Southeast Asian Nations began taking effect on 1 December. It encourages electronic invoicing and payments and closer cooperation on customs procedures. Electric vehicles and electronics are priorities for aligning standards and encouraging countries to recognise one another's test results. For a remaining signatory, the agreement takes effect 60 days after it notifies the ASEAN Secretary General that it has completed its domestic approval procedures.",
+      "whatItMeans": "Imagine a Hong Kong distributor buying electrical appliances made in mainland China for sale in Southeast Asia. Even if the import duty is low, it can still be expensive to sell the same appliance in several markets. A second safety test costs money, a paper invoice can delay payment and stock waiting at the border ties up cash. If authorities accept the same test results or can exchange documents electronically, a relatively small order may become worth taking. This agreement creates a basis for that cooperation. A distributor still needs to check which countries have brought the rules into effect and which documents the importing authority accepts for its particular product. Its Hong Kong address alone establishes neither where the appliances were made nor which trade rules apply to the shipment. The commercial choice is whether it can now quote a lower price or an earlier delivery date and still earn a margin if another inspection is required.",
+      "clients": [
+        "A Hong Kong distributor comparing two Southeast Asian markets should look beyond the advertised import duty. If one market accepts the mainland factory's test report and the other requires a new test, the same order can earn a different return. A firm quote needs the cost and timing of the procedure actually available on that route.",
+        "A mainland manufacturer might keep paying for separate product tests until it knows which buyers can use its existing certificates. It can ask the laboratory which models and markets its report covers before quoting for a new customer. That distinction matters where a small design change could require a fresh assessment.",
+        "A freight company handling paperwork for several Hong Kong exporters may gain time if customers, banks and customs authorities all accept electronic documents. If one still needs an original, a shipment could remain at the port. The company needs to check who accepts each document before promising a shorter delivery time."
+      ],
+      "lawFirms": [
+        "For the trade team, a Hong Kong distributor bidding for an order may need a quick answer on whether a mainland test certificate is accepted at the destination. The agreement encourages recognition, but its implementation varies. The client needs the rules for its particular appliance before it can put a delivery date and a price in its bid.",
+        "For the commercial team, a buyer may agree to pay once it receives an electronic invoice and evidence that the shipment cleared customs. If its supplier still insists on payment at dispatch, the Hong Kong intermediary has to finance the gap. The intermediary may want both contracts reviewed before offering the buyer faster or cheaper terms.",
+        "For the technology team, a logistics company may buy software that promises to exchange documents with customs systems across the region. A system that works in one market could still require manual entry in another. Before paying for the rollout, the client may ask the team to tie payment to successful tests on the routes its customers use."
+      ],
+      "sources": [
+        {
+          "title": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/china-and-asean-deepen-economic-ties-as-upgraded-free-trade-agreement-takes-effect"
+        }
+      ]
+    },
+    {
+      "id": "2026-W49-009",
+      "headline": "Hong Kong proposes compulsory breach reporting and direct regulation of data processors",
+      "week": "2026-W49",
+      "weekLabel": "30 Nov–6 Dec 2026",
+      "date": "2026-11-30",
+      "region": "HK",
+      "practiceAreas": [
+        "Cybersecurity / Data"
+      ],
+      "whatsTheNews": "Hong Kong announced 18 cybersecurity and personal data measures on 30 November following recent breaches. Proposed legal changes would require breach notifications within a specified period and introduce administrative fines. They would also directly regulate data processors and require policies on how long personal data is retained. The government plans to consult a Legislative Council panel on the proposed changes on 21 December.",
+      "whatItMeans": "A business may decide why customer information is collected while hiring another company to store or process it. That supplier is a data processor. An attack at the supplier can therefore expose the business's customers even though the business did not operate the affected server. Direct regulation would bring processors themselves within the proposed duties and information powers, while compulsory reporting would make the speed of discovering and explaining an incident commercially important. Keeping every old customer record also increases what could be exposed, which explains the proposed retention policies. A Hong Kong retailer or insurer needs to establish which firms hold its information, how quickly they can supply evidence and when old records should be removed. The package sets a direction for reform, but does not yet provide an enacted reporting deadline or fine schedule. Companies can prepare their systems without presenting the proposals as current duties.",
+      "clients": [
+        "Businesses that outsource customer databases need information from their suppliers when an incident occurs. A future reporting clock could run while management is still waiting for technical answers. Retailers and insurers should assess whether their current service arrangements would deliver enough reliable evidence to notify affected customers accurately.",
+        "Cloud and payroll providers could face direct privacy regulation under the proposals, rather than treating security only as a promise made to their customers. They need to assess the cost of retaining incident records and responding to requests for information. That could affect the price and service commitments they offer when renewing contracts.",
+        "Businesses holding years of inactive customer accounts face a practical retention decision. Removing unnecessary information can reduce the scale of a future incident, but deleting everything could remove records needed for claims or other duties. The proposed policies give management a reason to establish which records have a continuing business purpose."
+      ],
+      "lawFirms": [
+        "The proposal would put processors directly within the regime, so a Hong Kong retailer may call the technology contracts team before renewing its cloud agreement. It needs timely access to incident evidence held by the supplier. The commercial question is whether the service it is buying would let it meet a future reporting duty without an expensive emergency negotiation.",
+        "Mandatory breach notification is now part of the announced reform programme. An insurer with several customer systems may ask the data privacy team which internal decisions would need to be made quickly after an attack. It needs a process that distinguishes confirmed exposure from suspicion so that customers can act on accurate information.",
+        "Retention policies are expressly proposed, giving the disputes team a role when a company reviews old records. A business facing possible customer claims may want to delete unused accounts to reduce exposure, yet still need evidence to defend itself. Advice on preserving relevant material helps it avoid solving a security problem by creating an evidence problem."
+      ],
+      "sources": [
+        {
+          "title": "Hong Kong Government",
+          "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000386.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-W49-010",
+      "headline": "Hong Kong sets out bill offering selected businesses tax concessions for up to five years",
+      "week": "2026-W49",
+      "weekLabel": "30 Nov–6 Dec 2026",
+      "date": "2026-12-02",
+      "region": "HK",
+      "practiceAreas": [
+        "Tax"
+      ],
+      "whatsTheNews": "Hong Kong announced a bill on 2 December for a selective concessionary tax regime covering prescribed business activities. Approved enterprises could receive a 5% rate or, for corporations, an 8.25% rate for up to five years, depending on their activities and investment. Activities covered by the proposal include advanced manufacturing and headquarters operations. A government committee would assess individual applications even when spending and staffing requirements were met. The bill is scheduled for introduction on 9 December and, if passed, would apply from the 2027/28 assessment year.",
+      "whatItMeans": "Profits tax is charged on taxable profit, rather than the total value of sales. A lower rate can leave a business with more cash after tax, making a location more attractive for a new operation. A business that meets the staffing and spending thresholds could apply. Whether the concession would justify moving depends on how much taxable profit the new operation expects to make. Officials would also assess the investment and its contribution to Hong Kong, and could impose further conditions. A company comparing locations therefore cannot safely put the lowest advertised rate into its budget as though approval were certain. It needs to compare the potential tax saving with the cost of the activities, employees and premises it must maintain. The limited concession period also matters because a factory or regional headquarters may operate for much longer. The immediate decision is whether an investment still makes commercial sense if approval is delayed, conditions are demanding or the concession ends, while the bill itself remains subject to passage.",
+      "clients": [
+        "A multinational choosing where to put a new regional operation may find the proposed rates attractive, but minimum investment and employment requirements create real costs. Its location comparison should include a case without approval. Otherwise it could commit to premises and staff on the assumption that a discretionary benefit is already secured.",
+        "An enterprise seeking approval would have to explain the substance of its Hong Kong activities, not merely register a company. Management needs to decide which functions and employees genuinely belong in the proposed operation. Moving them may change reporting lines and operating costs elsewhere in the group as well as its Hong Kong tax bill.",
+        "An investor considering a business that hopes to qualify should separate the value of its existing operations from the value of an uncertain concession. A benefit lasting up to five years does not support an indefinite assumption of lower tax. The purchase price and cash forecasts need to reflect the actual approval conditions and time limit."
+      ],
+      "lawFirms": [
+        "The bill makes approval selective even after minimum thresholds are met. A company comparing Hong Kong with another location may ask the tax team whether its planned activities provide a credible basis for an application. That advice helps it decide whether to spend on a local operation before a concession has actually been granted.",
+        "The proposed concession depends on investment and staffing commitments. A company preparing a headquarters move may ask the commercial team how to sequence its lease and supplier commitments while approval remains uncertain. Conditions or staged commitments could reduce the cost of being tied to an operating plan that the final regime does not support.",
+        "The announced benefit would last no more than five years. A buyer valuing a potential qualifying business may ask the corporate team how any expected tax advantage is reflected in the purchase agreement. It needs to know who bears the cost if approval fails or promised conditions cannot be met after it acquires the business."
+      ],
+      "sources": [
+        {
+          "title": "Inland Revenue Department",
+          "url": "https://www.ird.gov.hk/eng/ppr/archives/26120201.htm"
         }
       ]
     }
