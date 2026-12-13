@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-13",
   "items": [
     {
       "headline": "Hong Kong exports rocket 40.8% in May as the world keeps buying AI gear",
@@ -6995,6 +6995,178 @@
         {
           "title": "Inland Revenue Department",
           "url": "https://www.ird.gov.hk/eng/ppr/archives/26120201.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-W50-001",
+      "headline": "Hong Kong passes tax bill widening relief for funds, family investment vehicles and carried interest",
+      "week": "2026-W50",
+      "weekLabel": "7–13 Dec 2026",
+      "date": "2026-12-09",
+      "region": "HK",
+      "practiceAreas": [
+        "Tax",
+        "Funds"
+      ],
+      "whatsTheNews": "On 9 December, Hong Kong’s Legislative Council passed a bill widening tax relief for private funds, family investment vehicles managed by eligible single family offices and carried interest, the share of investment profits paid to managers. The changes expand the range of investments that can qualify, including loans and private debt. In funds with several managers, a manager’s share of profits from their own portfolio can qualify for relief if the other conditions are met. The wider tax concessions and new reporting rules under the unified fund exemption apply from the 2025/26 year of assessment. The new economic substance requirements for funds begin in 2027/28.",
+      "whatItMeans": "Imagine a Hong Kong fund that lends money to a manufacturer. The manufacturer pays interest, which is income for the fund. After the fund pays its expenses and any tax due, it can distribute what is left to investors. If the loan now qualifies for an exemption, investors could keep more of the return even though the manufacturer pays exactly the same interest. A family that holds investments through a company may face a similar calculation under the separate rules for family investment vehicles. The timing matters because the tax changes reach back to eligible income earned before the vote. A manager may need to reopen the fund’s 2025/26 records both to work out the relief and to report the required information. The new economic substance test looks at what investment work actually takes place in Hong Kong. The 2027/28 start gives affected funds time to decide how to organise that work here. The earlier reporting obligation still applies while they make those arrangements.",
+      "clients": [
+        "A fund that set aside cash for tax on interest earned in 2025/26 may now have more to distribute to its investors. Before releasing that cash, the manager needs to check which loans qualify and which expenses belong to each loan. Paying out too much could leave the fund short when the tax bill falls due.",
+        "A single family office may be comparing a loan to a business with an investment in its shares. The wider range of eligible investments could change which option leaves the family with more income after tax. The office still has to weigh that saving against the risk that the borrower cannot repay the loan.",
+        "A fund manager who changed administrators last year may find that the former provider still holds the records needed for the first report. The government has allowed extra time for that first filing. The manager can use it to reconcile the two providers’ figures, especially if each recorded the same loan differently."
+      ],
+      "lawFirms": [
+        "For the tax team, the 2025/26 start means a family office may seek advice on an investment it has already sold. Suppose the family held a loan through a separate company and set aside cash for tax on the interest. Whether the concession covers that company and its income could decide how much cash the family can commit to its next investment.",
+        "For the funds team, the 2027/28 substance requirements could change a manager’s decision to renew an overseas advisory agreement for three years. Signing now could lock the fund into paying for work it later needs to bring to Hong Kong. The manager may ask the team to secure the right to move specific duties and reduce the adviser’s fee when they move.",
+        "For the employment team, a firm may want to reward a manager whose portfolio made money even though losses elsewhere wiped out the fund’s overall gain. The amendments clarify when that payment can qualify for tax relief. The firm may ask the team whether its existing pay agreements allow a payout in that situation or require the whole fund to make a profit."
+      ],
+      "sources": [
+        {
+          "title": "Hong Kong Government announcement on passage of the bill",
+          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm"
+        },
+        {
+          "title": "Hong Kong Government statement on the final amendments (Chinese)",
+          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900573.htm"
+        },
+        {
+          "title": "Hong Kong Government second reading speech on tax and reporting dates (Chinese)",
+          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900600.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-W50-002",
+      "headline": "Hong Kong lifts its Base Rate to 4.5% as three banks announce smaller increases in prime rates",
+      "week": "2026-W50",
+      "weekLabel": "7–13 Dec 2026",
+      "date": "2026-12-10",
+      "region": "HK",
+      "practiceAreas": [
+        "Banking & Finance"
+      ],
+      "whatsTheNews": "On 10 December the Hong Kong Monetary Authority raised its Base Rate by a quarter of a percentage point to 4.5% after the US Federal Reserve increased rates. HSBC raised its prime lending rate by 0.125 percentage points to 5.125% from 11 December, its first increase since 2023. Bank of China (Hong Kong) and Standard Chartered announced rises of the same size from 14 December. Their new prime rates will be 5.125% and 5.375% respectively.",
+      "whatItMeans": "Interest is the price of borrowing money. Why did Hong Kong’s official rate rise twice as much as the rate announced by three banks? The Hong Kong dollar is linked to the US dollar, and the formula for the local Base Rate takes account of US rates. The Monetary Authority uses that rate to help set the price banks pay when they borrow from it using assets as security. Each bank then sets its own prime rate, a starting point for pricing some customer loans, taking account of how much it costs to fund itself. Imagine a shop that owes HK$8 million at one percentage point below its bank’s prime rate. If the full 0.125 percentage point rise passes through, the shop pays an extra HK$10,000 over a year on an unchanged balance. A shop paying a fixed rate could see no immediate change. To work out whether it can still afford a new branch, the owner needs the rate named in the loan agreement and the date it next changes.",
+      "clients": [
+        "A wholesaler may already have quoted a supermarket a fixed price for its Christmas stock. If the wholesaler borrowed at a rate tied to prime to buy that stock, the cost of waiting for payment could rise while the sale price stays fixed. For the next order it could offer a discount for earlier payment and compare that cost with the interest saved.",
+        "A flat owner whose mortgage rate follows the cost of borrowing between banks may also have a ceiling tied to prime. A higher ceiling matters most if it was already limiting the monthly interest charge. Two neighbours with the same outstanding mortgage balance could therefore see quite different changes in their next payments.",
+        "HSBC also increased what it pays on eligible savings balances. A retailer with cash in the bank and a loan outstanding could compare the interest earned on a deposit with the interest saved by repaying debt. It also needs to know whether it could borrow the cash again if a supplier suddenly asked for payment in advance."
+      ],
+      "lawFirms": [
+        "For the banking team, the gap between the official rise and the banks’ smaller increases matters to a borrower about to refinance. A lower advertised rate can still cost more if the bank uses a higher starting rate or can change the discount. The borrower may ask the team to compare the two offers before signing away its existing terms.",
+        "For the restructuring team, a rise in interest costs can bring a profitable hotel close to breaking a promise to earn a certain multiple of its interest bill. Its owner may ask whether the higher charge enters the next calculation and when to approach lenders for a waiver. Waiting until the test date could leave little bargaining time.",
+        "For the property team, a developer buying a site with borrowed money may now want to complete the purchase only once a tenant is ready to move in. Every extra month between paying for the site and collecting rent costs more if its loan follows prime. The developer may ask what it would cost to move the completion date under the sale agreement."
+      ],
+      "sources": [
+        {
+          "title": "Hong Kong Monetary Authority",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261210-3/"
+        },
+        {
+          "title": "RTHK on bank lending rates",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1881052-20261210.htm"
+        },
+        {
+          "title": "RTHK on the HKMA decision",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1881002-20261210.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-W50-010",
+      "headline": "Hong Kong expects at least HK$5 billion in this year’s investor entry scheme portfolio",
+      "week": "2026-W50",
+      "weekLabel": "7–13 Dec 2026",
+      "date": "2026-12-07",
+      "region": "HK",
+      "practiceAreas": [
+        "Funds"
+      ],
+      "whatsTheNews": "On 7 December the Hong Kong Investment Corporation named the managers of the 2026 investment pool under the New Capital Investment Entrant Scheme. It expects this round to reach at least HK$5 billion by the end of the year, with the capital divided equally among the selected managers. Eligible applicants must put HK$3 million of their minimum HK$30 million investment into the portfolio. The managers are due to begin investing in the first quarter of 2027, with the money locked up for seven years from 1 January. Selected proposals include work on medicines, manufacturing and artificial intelligence.",
+      "whatItMeans": "One applicant contributing HK$3 million might find it difficult to buy a stake in a promising medical research company, assess the science and still have money left to spread the risk. Pooling contributions lets professional managers invest across businesses and gives those businesses access to a much larger source of capital. The managers decide where to invest within the terms of their appointment. Being named as a manager is therefore different from a particular company receiving a cheque. The seven year commitment matters because research can take years and shares in a young company can be hard to sell. A manager can fund a trial without having to find a buyer every time an investor wants cash back. But a successful trial in year six could still leave several years of work before a sale is possible. The manager has to consider who could finance the next stage and how the original investors might eventually get their money back.",
+      "clients": [
+        "An applicant who plans to use some of the invested money to pay university fees in four years needs to budget around the seven year restriction. Even if the investments rise in value in that time, the applicant may have no way to spend the gain when the fees fall due. Other savings would have to cover that bill.",
+        "A selected manager looking at an early stage business has to decide whether to invest most of its planned amount immediately or keep some for a later round. Using all the money now could leave a promising project short of cash just as it reaches the point where a larger investor would be willing to join.",
+        "A founder may welcome an investor with committed capital but still need to ask how much time remains when the investment is actually made. A company receiving money several years into the period may face pressure for a sale sooner than expected. The founder can weigh that timing alongside the valuation on offer."
+      ],
+      "lawFirms": [
+        "For the funds team, the seven year period starts in January even if a manager takes months to find its first investment. A manager considering a project with a long development period may ask what happens to unsold shares at the end of the term. Its ability to wait for a buyer could change the price it offers today.",
+        "For the corporate team, a founder approached by one of the selected managers may be asked to let the investor force a sale if an acceptable buyer appears. The founder may want to keep building the business beyond the fund’s timetable. The team could be asked to negotiate a minimum sale price or a right to buy the investor out.",
+        "For the intellectual property team, some winning proposals pair investment managers with technology companies. A young business may have to show a potential industry competitor how its product works to secure funding. It may ask how much technical information the investor can pass on before it opens its research files."
+      ],
+      "sources": [
+        {
+          "title": "Hong Kong Investment Corporation",
+          "url": "https://www.hkic.org.hk/latest-updates/announces-the-appointment-of-fund-managers-and-service-provider-dec-2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-W50-011",
+      "headline": "EU names Amazon and Microsoft as its first cloud gatekeepers",
+      "week": "2026-W50",
+      "weekLabel": "7–13 Dec 2026",
+      "date": "2026-12-08",
+      "region": "Global / HK",
+      "practiceAreas": [
+        "Competition",
+        "IP / TMT"
+      ],
+      "whatsTheNews": "On 8 December the European Commission named Amazon and Microsoft as the first gatekeepers for cloud services under the Digital Markets Act. The decisions cover Amazon Web Services and Microsoft Azure. The Commission found that many businesses depend on these services to reach customers and that features unique to each provider make switching difficult. The decisions follow two investigations opened in November 2025 and preliminary findings in June 2026. Amazon and Microsoft have six months to bring the services into line with the relevant obligations.",
+      "whatItMeans": "A cloud provider rents out computing power, storage and software. A Hong Kong travel business selling to European customers can use that service to cope with a rush of holiday bookings without buying enough computers for its busiest day. Over time, its developers might build the booking system around tools available from only one provider. Even if another provider offers a lower price, moving could mean rewriting software and risking an interruption while customers are paying. The cost of leaving gives the existing supplier bargaining power when the contract comes up for renewal. The EU uses the term gatekeeper for businesses that control an important route to customers. Designation brings specific duties for the services covered in Europe. A Hong Kong group considering a global renewal now needs to find out which of its operations will benefit from any change and how much work a move would still involve.",
+      "clients": [
+        "A Hong Kong retailer with a European website may be offered a large discount for committing to three more years of cloud spending. Signing now could save money immediately but leave it paying for unused capacity if switching becomes easier. It can price a shorter deal while it waits for the providers’ implementation plans.",
+        "A software company that sells to European hotels may lose potential customers if its product runs on only one cloud. It needs to estimate how many extra subscriptions it could win by supporting another provider. The designation gives it a reason to ask customers what still stops them from changing suppliers.",
+        "A rival cloud provider could offer to cover part of the cost of moving a customer’s records. If the real expense lies in rebuilding an application, free data transfer alone may win few customers. Testing a move with one booking system could help the provider decide what support it can profitably offer."
+      ],
+      "lawFirms": [
+        "For the competition team, a Hong Kong software supplier selling in Europe may have a concrete example of being unable to reach customers on one of the two services. With six months for implementation, it may ask which practices fall within the new duties and what evidence would support taking the issue to the Commission.",
+        "For the technology contracts team, a group buying cloud services for offices in Europe and Hong Kong may receive different terms for each region. It may ask whether it can negotiate the same exit assistance across the group. Maintaining two processes for moving customer records could wipe out the saving from a new supplier.",
+        "For the corporate team, a buyer valuing a European online business may have assumed that it can move the business onto its own cloud immediately. The Commission’s findings give the buyer a reason to question that saving. It may ask whether the seller must keep the existing service running during a longer migration and at whose cost."
+      ],
+      "sources": [
+        {
+          "title": "European Commission",
+          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+        }
+      ]
+    },
+    {
+      "id": "2026-W50-012",
+      "headline": "US House passes bill to restrict Chinese vehicles and connected car technology",
+      "week": "2026-W50",
+      "weekLabel": "7–13 Dec 2026",
+      "date": "2026-12-10",
+      "region": "Global / HK",
+      "practiceAreas": [
+        "International Trade",
+        "China / Cross-border"
+      ],
+      "whatsTheNews": "On 9 December the US House of Representatives passed the Connected Vehicle Security Act of 2026. The bill would restrict US sales and imports of vehicles primarily designed or manufactured in China and certain other countries. Separate provisions cover specified software in vehicles from model year 2027 and certain communications hardware from 2030, subject to exceptions. The bill also takes account of who owns or controls vehicle makers and suppliers. RTHK reported on 10 December that its prospects in the Senate remained uncertain.",
+      "whatItMeans": "A connected car can exchange information with other devices and receive software updates. The factory that assembles it may buy its communications equipment from one company and license the software from another. Under the House bill, moving final assembly to a different country could still leave a car caught by restrictions because of who designed it or supplied the software. That matters to a Hong Kong trading company arranging components for a manufacturer that wants to sell the same model in several markets. It could be cheaper to buy a single large batch, but one restricted component could leave the company holding stock it cannot use for US orders. The bill still has to clear further steps before it can become law. The immediate decision is whether to pay now to test an alternative supplier or wait and risk missing the manufacturer’s production deadline if the restrictions take effect.",
+      "clients": [
+        "A Hong Kong component distributor may have agreed to buy a full year of equipment to secure a lower unit price. Before renewing that commitment it can ask which orders are for US models and which could be filled elsewhere. That tells it how much stock it might have to sell at a discount if the rules change.",
+        "A mainland carmaker considering a new assembly plant abroad needs to check where the intended models were designed and who supplies their software. If those features still prevent US sales, the plant may need to earn its return from other markets. That changes the number of cars it makes sense to build there.",
+        "A Hong Kong investor considering a stake in a vehicle supplier may also want seats on its board. The bill takes account of control as well as ownership. The investor needs to weigh the influence it would gain against the value of US orders the target could lose if the arrangement brings it within the restrictions."
+      ],
+      "lawFirms": [
+        "For the trade team, a Hong Kong exporter may have a buyer asking it to confirm that a car assembled outside China will qualify for US sale. The House text also looks at design and specified technology. The exporter may ask which supplier records it needs before accepting liability for an answer it cannot verify from the factory address alone.",
+        "For the corporate team, a carmaker raising money from a Hong Kong investment group may need to consider how a board seat or voting agreement affects the ownership tests in the bill. The company may ask for different rights if the rules take effect, so it can raise cash now without putting a future US launch at risk.",
+        "For the commercial team, a parts supplier may be asked to accept cancelled orders if the bill becomes law. The supplier could already have paid for tooling that fits only one model. It may ask the team to secure payment for that work and to distinguish a legal restriction from a buyer simply changing its sales forecast."
+      ],
+      "sources": [
+        {
+          "title": "Reuters via RTHK",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1880973-20261210.htm"
+        },
+        {
+          "title": "Axios",
+          "url": "https://www.axios.com/2026/12/09/china-auto-congress-house-connected-vehicle-security-act"
+        },
+        {
+          "title": "US Congressional Record",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6670.htm"
         }
       ]
     }
