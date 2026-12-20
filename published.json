@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-20",
   "items": [
     {
       "headline": "Hong Kong exports rocket 40.8% in May as the world keeps buying AI gear",
@@ -7167,6 +7167,125 @@
         {
           "title": "US Congressional Record",
           "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6670.htm"
+        }
+      ]
+    },
+    {
+      "id": "2026-W51-003",
+      "headline": "Hong Kong stock exchange asks companies to explain how they use shareholders’ money",
+      "week": "2026-W51",
+      "weekLabel": "14–20 Dec 2026",
+      "date": "2026-12-18",
+      "region": "HK",
+      "practiceAreas": [
+        "Capital Markets",
+        "ESG"
+      ],
+      "whatsTheNews": "On 18 December Hong Kong’s stock exchange published a combined review of listed companies’ financial, governance and environmental reporting for the 2025 financial year. It found high compliance with disclosure rules and accounting standards. It asked companies to explain more clearly how they used shareholders’ funds, decided on dividends and assessed business performance. The exchange also reported wider use of climate scenarios and launched a webpage for comparing companies’ financial figures.",
+      "whatItMeans": "A dividend is money a company distributes to its shareholders. Why might a profitable company pay a smaller one? Imagine a retailer that has sold HK$10 million of goods to department stores on credit. It can record sales before the stores pay. Meanwhile, its suppliers want cash for the next batch of stock. A second retailer with the same profit might have collected every dollar and still choose to keep the money to open a new branch. The first needs cash to keep trading. The second is asking shareholders to trust it to earn more from expansion than they could earn by taking the cash themselves. A line saying the board wants to keep funds for future needs would leave investors guessing which business they own. The exchange’s review gives boards a reason to explain the choice, how much money is involved and what future results would show whether keeping it was worthwhile.",
+      "clients": [
+        "A Hong Kong retailer that plans to hold back dividends for new branches could show investors what it has already committed to landlords and how quickly earlier shops became profitable. That gives shareholders a way to judge the expansion when the next set of accounts arrives, even if total sales rise.",
+        "A company with growing profits and slow collections may face pressure to pay a dividend it cannot readily fund. Its directors can compare the dates customers are likely to pay with the dates wages and debt payments fall due. Explaining that gap could help them defend a smaller payout without promising a recovery date.",
+        "A fund choosing between two Hong Kong companies can use the new comparison page to spot a difference in payouts. It then needs to ask what happened to the money each business kept. A low payout may look attractive if past spending lifted earnings per share, and much less so if it repeatedly covered losses."
+      ],
+      "lawFirms": [
+        "For the listed companies team, a board preparing its next report may have told investors that money raised for a new factory would be spent by now. The exchange has singled out the use of funds. If the factory is delayed, the company may ask whether shareholders need an announcement before the annual report appears.",
+        "For the corporate team, a listed group under pressure to explain a small dividend may earn most of its profit in subsidiaries. The board needs to know which subsidiaries can pass money up to the company that pays shareholders. A restriction in one borrowing agreement could change what the board can responsibly propose.",
+        "For the sustainability team, wider use of climate scenarios gives investors more ways to compare claims about future spending. A logistics company may say its warehouses can withstand flooding while budgeting for expensive upgrades. It could ask the team how to explain which protections exist today and which still need funding."
+      ],
+      "sources": [
+        {
+          "title": "Hong Kong Exchanges and Clearing",
+          "url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261218news?sc_lang=en"
+        }
+      ]
+    },
+    {
+      "id": "2026-W51-006",
+      "headline": "China says it is working with the US to extend their trade truce beyond 10 January",
+      "week": "2026-W51",
+      "weekLabel": "14–20 Dec 2026",
+      "date": "2026-12-17",
+      "region": "Global / HK",
+      "practiceAreas": [
+        "International Trade",
+        "China / Cross-border"
+      ],
+      "whatsTheNews": "On 17 December China’s commerce ministry said China and the United States would work towards extending their trade truce. The arrangement was due to expire on 10 January. It limits increases in certain US tariffs on goods from China and includes Chinese waivers of export controls on some critical minerals, including certain rare earths. The two presidents had discussed trade in Miami that week. The ministry’s statement did not set out final terms for an extension.",
+      "whatItMeans": "A Hong Kong trader can agree a price in December for goods that reach a US port in January. A tariff is a tax on imports. The bill can depend on the rules that apply when goods enter the market, so signing the sales contract today may leave the final cost open. Imagine the trader agrees to deliver goods for US$110, including any duty, and expects its total cost to be US$105. An extra US$6 of duty would turn a US$5 profit into a US$1 loss. Those figures illustrate the risk of a fixed price. There is a separate problem if a mainland supplier needs permission to export a mineral used in a product. A buyer might accept a higher price and still be unable to get the material on time. The talks matter on both sides of that supply chain. Before promising January delivery, the trader needs to know which goods depend on a waiver and which contracts allow it to pass on a change in duty.",
+      "clients": [
+        "A Hong Kong seller quoting a price that includes US import duty could offer the buyer a choice. A fixed price might include a cushion for the January uncertainty, while a lower price could move with the actual duty bill. The buyer’s willingness to accept that adjustment determines how aggressively the seller can compete.",
+        "A manufacturer outside mainland China importing a rare earth covered by a waiver may have enough stock to finish current orders but too little for February. Buying extra now would tie up cash and might prove unnecessary. It needs to compare the cost of carrying that stock with what it would lose if a production line stopped.",
+        "A US customer buying through a Hong Kong sourcing office may want an earlier sailing to reduce its exposure to the January date. Paying for faster transport makes sense only if the goods can also clear the relevant customs step in time. A shipment delayed at the port could leave the buyer paying both extra bills."
+      ],
+      "lawFirms": [
+        "For the trade team, a Hong Kong supplier may have dozens of orders crossing the January date but only a few products within the measures under discussion. Before it asks every buyer for a price rise, it needs advice on how US customs would classify each product and which event fixes the duty that applies.",
+        "For the commercial team, a seller may have promised to cover all import costs while its purchase contract lets the factory pass on extra charges. The pending talks put a price on that mismatch. The seller could ask which January orders it can still renegotiate before it agrees to another batch on the same terms.",
+        "For the disputes team, a Hong Kong buyer relying on a mineral waiver could face a factory that stops shipping while it waits for details of an extension. Missing a deadline could cost the buyer a customer. It may need advice on when it can buy replacements elsewhere and claim the extra cost from the original supplier."
+      ],
+      "sources": [
+        {
+          "title": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/world-news/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says-5091939"
+        }
+      ]
+    },
+    {
+      "id": "2026-W51-007",
+      "headline": "UK orders Meta to keep WhatsApp open to rival AI agents during competition inquiry",
+      "week": "2026-W51",
+      "weekLabel": "14–20 Dec 2026",
+      "date": "2026-12-14",
+      "region": "Global / HK",
+      "practiceAreas": [
+        "Competition",
+        "IP / TMT"
+      ],
+      "whatsTheNews": "On 14 December the UK Competition and Markets Authority ordered Meta to let rival artificial intelligence agents operate on WhatsApp while it investigates the company. The order preserves the access terms in place immediately before the inquiry opened on 9 December. The authority is examining whether Meta was restricting rivals while giving its own agent, Muse, a prominent position on the service. The temporary order protects access for UK users. The authority has yet to decide whether Meta broke competition law.",
+      "whatItMeans": "An AI agent is software that can carry out tasks for a user. Imagine a Hong Kong developer sells software that finds replacement flights for British passengers. Customers can ask for help inside WhatsApp, where they already receive travel messages. Losing that route would mean persuading people stuck at an airport to download an unfamiliar app and set up an account. Even a better service might lose customers to a rival already inside WhatsApp. Meta runs the messaging service and offers its own agent. That combination explains the competition concern. A final ruling could come too late for a developer that runs out of paying customers in the meantime. The temporary order preserves the earlier access terms while the authority examines the evidence. A developer can plan a UK launch with more confidence about the immediate future, but still has to decide whether to pay for a second way to reach customers.",
+      "clients": [
+        "A Hong Kong developer with a working WhatsApp service for UK customers could keep spending on improvements while the order applies. A contract promising access for several years is a different bet. The developer may want to offer support through a website as well before promising uninterrupted service.",
+        "A Hong Kong travel agency serving UK passengers may be choosing between a specialist agent and Meta’s own product. The temporary order gives it room to compare how well each one handles cancellations. It still needs to budget for moving bookings and customer queries if it later has to switch suppliers.",
+        "A Hong Kong investor considering a stake in a software company could ask how many paying users reach it only through WhatsApp in Britain. Losing those users could make the company worth far less. The investor might release part of its funding only after customers begin using a second channel."
+      ],
+      "lawFirms": [
+        "For the competition team, a Hong Kong developer may still face obstacles reaching UK users after the order. It could ask the team to compare the access it had before 9 December with what Meta now offers. That helps the client decide whether it has evidence worth putting before the UK authority while the inquiry is open.",
+        "For the technology team, a travel agency may be ready to sign a long contract because access has been preserved for now. It will want the supplier to move existing conversations to another service if access changes. The team can establish who has the right to transfer the records and who would pay for the move.",
+        "For the investment team, a buyer might value a developer on the assumption that its biggest UK customer will renew. If that customer can walk away as soon as WhatsApp access changes, the temporary order offers little comfort beyond the inquiry. The buyer could ask how to tie part of the price to an actual renewal."
+      ],
+      "sources": [
+        {
+          "title": "UK Competition and Markets Authority",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp?trk=public_post_comment-text"
+        }
+      ]
+    },
+    {
+      "id": "2026-W51-012",
+      "headline": "European Commission fines TikTok €1.91 billion over addictive design",
+      "week": "2026-W51",
+      "weekLabel": "14–20 Dec 2026",
+      "date": "2026-12-17",
+      "region": "Global / HK",
+      "practiceAreas": [
+        "IP / TMT"
+      ],
+      "whatsTheNews": "On 17 December the European Commission fined TikTok €1.91 billion for breaching the EU Digital Services Act. It found that TikTok had failed to address harm to users from the addictive design of its service. The Commission singled out features including endless scrolling, automatic video playback and feeds tailored closely to individual users. It highlighted risks to children and vulnerable adults and said TikTok must change its design and introduce safeguards.",
+      "whatItMeans": "Consider a Hong Kong cosmetics brand paying to put videos in front of shoppers in Europe. The longer someone keeps scrolling, the more chances a platform has to show paid advertisements. The Commission objects to the way TikTok’s design can make it hard for people to stop. If new safeguards shorten viewing sessions, there may be fewer chances to show an advert. What would that mean for the brand? Suppose it spends HK$20,000 and gets 200 orders. Each order costs HK$100 in advertising. If the same budget brings in only 125 orders, that rises to HK$160. A product earning HK$130 per order after other costs would go from making money to losing it. Fewer views could also leave sales unchanged if the remaining viewers are the ones most likely to buy. A brand booking a European campaign now has a reason to ask whether it is paying for views, visits to its shop or completed sales.",
+      "clients": [
+        "A Hong Kong exporter selling directly to EU shoppers could test smaller advertising purchases before committing its entire launch budget. It might keep spending if fewer viewers still produce enough profitable orders. Counting completed purchases after returns would tell it more than counting people who watched a clip.",
+        "An agency that promised a fixed number of views for a set price could have to buy extra advertising if space becomes more expensive. A client paying the agency for each sale would leave it exposed to a different risk. The agency needs to price the promise it actually makes before quoting for a new campaign.",
+        "A Hong Kong clothing brand may have ordered stock for a European launch on the strength of sales from earlier videos. If the same advertising budget brings in fewer shoppers, it could be left discounting unsold items. Splitting the order into two deliveries would give it time to test demand before taking the rest."
+      ],
+      "lawFirms": [
+        "For the advertising team, an agency may have sold a guaranteed European audience before learning that TikTok must change its design. If the campaign falls short, the client could demand a refund. The agency may ask whether providing extra views on another platform would fulfil the promise or require the client’s consent.",
+        "For the intellectual property team, a retailer may have permission to use a song on TikTok through a licence negotiated by the platform. If it moves the campaign to protect European sales, that permission may cover only the original platform. The retailer needs to know whether to buy separate music rights or replace the soundtrack.",
+        "For the technology regulation team, a Hong Kong company running a video service in Europe may be deciding whether to copy automatic playback. The Commission has identified that feature among several concerns. The company could ask which rules apply to its own service before it spends money rebuilding the way users watch videos."
+      ],
+      "sources": [
+        {
+          "title": "European Commission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
         }
       ]
     }
